@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #00102A;
+  --color-navy-light: #0A1D3D;
+  --color-navy-lighter: #0F2850;
+  --color-electric: #146BFF;
+  --color-electric-dark: #0D52CC;
+  --color-gold: #F5B936;
+  --color-gold-light: #F5D06A;
+  --color-text-light: #E8EDF5;
+  --color-text-muted: #8B95A8;
+  --color-white: #FFFFFF;
+
+  --font-display: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', 'Manrope', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    background-color: var(--color-navy);
+    color: var(--color-white);
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  #root {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@layer components {
+  /* Smooth transitions for rating buttons */
+  .rating-btn {
+    transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .rating-btn:hover {
+    transform: scale(1.02);
+  }
+
+  .rating-btn:active {
+    transform: scale(0.98);
+  }
+
+  .rating-btn:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  /* Subtle gold glow effect on hover */
+  .rating-btn:hover {
+    box-shadow:
+      0 0 20px rgba(245, 185, 54, 0.15),
+      0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Page transition wrapper */
+  .page-enter {
+    animation: pageIn 250ms ease-out forwards;
+  }
+
+  /* Send button */
+  .send-btn {
+    transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .send-btn:hover:not(:disabled) {
+    background-color: var(--color-electric-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(20, 107, 255, 0.3);
+  }
+
+  .send-btn:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  .send-btn:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  /* Back button */
+  .back-btn {
+    transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .back-btn:hover {
+    color: var(--color-white);
+  }
+
+  .back-btn:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  /* Language toggle */
+  .lang-toggle {
+    transition: all 200ms ease;
+  }
+
+  .lang-toggle:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Success animation */
+  .success-check {
+    animation: checkPulse 600ms ease-out forwards;
+  }
+
+  /* Gold sweep line */
+  .gold-sweep {
+    animation: sweepGlow 3s ease-in-out infinite;
+  }
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes checkPulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes sweepGlow {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

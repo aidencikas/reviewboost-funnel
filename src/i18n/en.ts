@@ -1,0 +1,30 @@
+export const en = {
+  ratingTitle: 'HOW WOULD YOU RATE\nYOUR EXPERIENCE TODAY?',
+  ratingSubtitle: 'Your feedback helps us improve and deliver the best service.',
+  stars5: '5 – EXCELLENT',
+  stars4: '4 – VERY GOOD',
+  stars3: '3 – GOOD',
+  stars2: '2 – NOT GREAT',
+  stars1: '1 – POOR',
+
+  feedbackTitle: 'THANK YOU\nFOR YOUR FEEDBACK',
+  feedbackSubtitle: 'Your feedback helps us improve.',
+  feedbackPlaceholder: 'Tell us about your experience...',
+  feedbackSend: 'SEND FEEDBACK',
+  feedbackSending: 'SENDING...',
+  feedbackValidation: 'Please tell us about your experience.',
+  feedbackBack: 'Back',
+
+  thankTitle: 'THANK YOU\nFOR YOUR FEEDBACK!',
+  thankSubtitle: 'We appreciate you taking the time to share your experience.',
+  thankReceived: 'Your feedback has been received.',
+  thankAgain: 'Thanks again!',
+  thankHope: 'We hope to serve you again soon.',
+
+  poweredBy: 'POWERED BY',
+  brand: 'REVIEWBOOST',
+  website: 'reviewboost.lt',
+  starsLabel: 'stars',
+  starLabel: 'star',
+  feedbackHint: 'You selected {count} {label}.',
+};

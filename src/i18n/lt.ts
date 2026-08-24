@@ -1,0 +1,30 @@
+export const lt = {
+  ratingTitle: 'KAIP ĮVERTINTUMĖTE\nSAVO PATIRTĮ ŠIANDIEN?',
+  ratingSubtitle: 'Jūsų atsiliepimas padeda mums tobulėti.',
+  stars5: '5 – PUIKIAI',
+  stars4: '4 – LABAI GERAI',
+  stars3: '3 – GERAI',
+  stars2: '2 – GALĖTŲ BŪTI GERIAU',
+  stars1: '1 – PRASTAI',
+
+  feedbackTitle: 'AČIŪ UŽ JŪSŲ\nATSILIEPIMĄ',
+  feedbackSubtitle: 'Jūsų atsiliepimas padeda mums tobulėti.',
+  feedbackPlaceholder: 'Papasakokite apie savo patirtį...',
+  feedbackSend: 'SIŲSTI ATSILIEPIMĄ',
+  feedbackSending: 'SIUNČIAMA...',
+  feedbackValidation: 'Prašome parašyti apie savo patirtį.',
+  feedbackBack: 'Atgal',
+
+  thankTitle: 'AČIŪ UŽ JŪSŲ\nATSILIEPIMĄ!',
+  thankSubtitle: 'Ačiū, kad skyrėte laiko pasidalinti savo patirtimi.',
+  thankReceived: 'Jūsų atsiliepimas gautas.',
+  thankAgain: 'Ačiū dar kartą!',
+  thankHope: 'Tikimės, kad galėsime Jums vėl padėti.',
+
+  poweredBy: 'SUKURTA SU',
+  brand: 'REVIEWBOOST',
+  website: 'reviewboost.lt',
+  starsLabel: 'žvaigždutės',
+  starLabel: 'žvaigždutė',
+  feedbackHint: 'Jūs pasirinkote {count} {label}.',
+};
