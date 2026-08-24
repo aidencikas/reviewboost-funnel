@@ -1,4 +1,4 @@
 export const businessConfig = {
-  businessName: 'CUSTOMER BUSINESS',
-  googleReviewUrl: 'https://g.page/r/EXAMPLE/review',
+  businessName: 'Teleneras MB',
+  googleReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJM5IiQG-V3UYRCFfwhBlXPOA',
 };
